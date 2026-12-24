@@ -42,9 +42,11 @@ header {
     padding: 12px 5%;
 }
 
+/* Логотип DH */
+
 .brand {
     font-family: 'Arial Narrow', 'Bahnschrift', Arial, sans-serif;
-    font-size: 24px;
+    font-size: 28px;
     font-weight: 600;
     font-style: italic;
     letter-spacing: 2px;
@@ -53,9 +55,8 @@ header {
 
 .brand b {
     color: #ed3030;
-    font-size: 27px;
+    font-size: 28px;
     font-weight: 600;
-    margin-right: 10px;
 }
 
 nav {
@@ -87,12 +88,15 @@ nav a:hover {
     box-shadow: 0 0 20px #ff222255;
 }
 
+/* Главный экран */
+
 .hero {
     min-height: calc(100vh - 74px);
     min-height: calc(100svh - 74px);
     display: flex;
     align-items: center;
     padding: 55px 6%;
+
     background:
         linear-gradient(
             90deg,
@@ -109,6 +113,7 @@ nav a:hover {
             center / cover no-repeat,
         url('./dh-site-background%20(2).webp')
             center / cover no-repeat;
+
     border-bottom: 1px solid #8e1717;
 }
 
@@ -156,6 +161,8 @@ h1 img {
 .meta em {
     font-style: normal;
 }
+
+/* Новости */
 
 .news {
     padding: 38px 5% 55px;
@@ -212,11 +219,30 @@ footer {
     flex-wrap: wrap;
 }
 
-/* Умеренные потёртости */
+/* Потёртости и царапины */
 
 @supports ((background-clip: text) or (-webkit-background-clip: text)) {
 
-    .brand span,
+    .brand b {
+        background-image:
+            repeating-linear-gradient(
+                125deg,
+                transparent 0px,
+                transparent 5px,
+                #790d0daa 6px,
+                transparent 7px,
+                transparent 13px
+            ),
+            linear-gradient(
+                #ff4545,
+                #c92020
+            );
+
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
     h2,
     h3,
     .tagline {
@@ -232,26 +258,6 @@ footer {
             linear-gradient(
                 #f5f1ed,
                 #d8d1cc
-            );
-
-        -webkit-background-clip: text;
-        background-clip: text;
-        color: transparent;
-    }
-
-    .brand b {
-        background-image:
-            repeating-linear-gradient(
-                125deg,
-                transparent 0px,
-                transparent 8px,
-                #790d0d88 9px,
-                transparent 10px,
-                transparent 17px
-            ),
-            linear-gradient(
-                #ff4545,
-                #c92020
             );
 
         -webkit-background-clip: text;
@@ -312,13 +318,12 @@ a:focus-visible {
     }
 
     .brand {
-        font-size: 17px;
+        font-size: 23px;
         letter-spacing: 1px;
     }
 
     .brand b {
-        font-size: 20px;
-        margin-right: 5px;
+        font-size: 23px;
     }
 
     .download {
@@ -357,9 +362,10 @@ a:focus-visible {
 
 <header>
 
-    <a class="brand" href="#home">
+    <a class="brand"
+       href="#home"
+       aria-label="Dead Horizon">
         <b>DH</b>
-        <span>DEAD HORIZON</span>
     </a>
 
     <nav aria-label="Навигация">
@@ -419,10 +425,11 @@ a:focus-visible {
 
             <article>
                 <small>ОБНОВЛЕНИЕ САЙТА</small>
-                <h3>Версия сайта 1.0.5</h3>
+                <h3>Версия сайта 1.0.6</h3>
                 <p>
-                    Обновлённые шрифты, улучшенная
-                    читаемость и атмосферные потёртости.
+                    Обновлённая шапка сайта,
+                    компактный логотип DH
+                    и атмосферные потёртости.
                 </p>
             </article>
 
@@ -451,8 +458,11 @@ a:focus-visible {
 
 <footer>
     <span>© 2026 Dead Horizon</span>
-    <span>Версия сайта: 1.0.5</span>
+    <span>Версия сайта: 1.0.6</span>
 </footer>
+
+</body>
+</html>
 
 </body>
 </html>

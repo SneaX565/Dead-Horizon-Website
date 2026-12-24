@@ -8,6 +8,84 @@
 
     <style>
         * {
+/* Dead Horizon 1.0.4 */
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+.brand {
+    font-family: Impact, 'Arial Black', sans-serif;
+    font-style: italic;
+    font-size: 23px;
+    letter-spacing: 2px;
+}
+
+.brand b {
+    color: #ed2020;
+    font-size: 28px;
+}
+
+.brand, h2, h3, .tagline,
+nav a, .download, .intro p,
+.meta span, article p, small, footer {
+    background-image: repeating-linear-gradient(
+        117deg,
+        #f1e9e4 0px,
+        #f1e9e4 5px,
+        #b8aaa5 6px,
+        #f1e9e4 7px,
+        #f1e9e4 12px
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.download, .meta span {
+    color: #eee;
+    background-clip: border-box;
+    -webkit-background-clip: border-box;
+    background-image: linear-gradient(
+        120deg, #780909, #bc1414
+    );
+}
+
+.hero {
+    min-height: calc(100svh - 74px);
+    background:
+        linear-gradient(
+            90deg,
+            #100909d9,
+            #10090955 45%,
+            transparent 85%
+        ),
+        linear-gradient(
+            0deg,
+            #100909,
+            transparent 20%
+        ),
+        url('./dh-site-background.webp')
+            center / cover no-repeat,
+        url('./dh-site-background%20(2).webp')
+            center / cover no-repeat;
+}
+
+h2, h3 {
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 800px) {
+    .brand {
+        font-size: 16px;
+    }
+
+    .brand b {
+        font-size: 20px;
+    }
+}
+
             box-sizing: border-box;
         }
 

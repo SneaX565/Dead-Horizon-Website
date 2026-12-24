@@ -7,6 +7,7 @@
 <title>Dead Horizon</title>
 
 <style>
+
 * {
     box-sizing: border-box;
 }
@@ -42,16 +43,18 @@ header {
 }
 
 .brand {
-    font-family: Impact, 'Arial Black', sans-serif;
-    font-size: 25px;
+    font-family: 'Arial Narrow', 'Bahnschrift', Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 600;
     font-style: italic;
-    font-weight: 900;
     letter-spacing: 2px;
+    white-space: nowrap;
 }
 
 .brand b {
-    color: #ed2020;
-    font-size: 30px;
+    color: #ed3030;
+    font-size: 27px;
+    font-weight: 600;
     margin-right: 10px;
 }
 
@@ -62,7 +65,7 @@ nav {
 }
 
 nav a {
-    font-weight: bold;
+    font-weight: 500;
     transition: 0.2s;
 }
 
@@ -75,7 +78,7 @@ nav a:hover {
     border: 1px solid #ff5151;
     border-radius: 8px;
     padding: 12px 20px;
-    font-weight: bold;
+    font-weight: 600;
     transition: 0.2s;
 }
 
@@ -127,7 +130,8 @@ h1 img {
     border-left: 4px solid #e22;
     padding-left: 16px;
     font-size: clamp(19px, 2vw, 26px);
-    font-weight: bold;
+    font-weight: 600;
+    letter-spacing: 0.5px;
 }
 
 .intro p {
@@ -149,6 +153,10 @@ h1 img {
     border-radius: 6px;
 }
 
+.meta em {
+    font-style: normal;
+}
+
 .news {
     padding: 38px 5% 55px;
 }
@@ -160,7 +168,8 @@ h2 {
 }
 
 h2, h3 {
-    font-weight: 900;
+    font-family: 'Arial Narrow', 'Bahnschrift', Arial, sans-serif;
+    font-weight: 600;
     letter-spacing: 1px;
 }
 
@@ -190,7 +199,8 @@ article p {
 
 small {
     color: #ff7777;
-    font-weight: bold;
+    font-weight: 600;
+    letter-spacing: 0.5px;
 }
 
 footer {
@@ -202,22 +212,27 @@ footer {
     flex-wrap: wrap;
 }
 
-/* Потёртости текста */
+/* Умеренные потёртости */
 
-@supports (background-clip: text) or (-webkit-background-clip: text) {
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
 
     .brand span,
     h2,
     h3,
     .tagline {
-        background-image: repeating-linear-gradient(
-            117deg,
-            #f1e9e4 0px,
-            #f1e9e4 5px,
-            #a99c96 6px,
-            #f1e9e4 7px,
-            #f1e9e4 12px
-        );
+        background-image:
+            repeating-linear-gradient(
+                125deg,
+                transparent 0px,
+                transparent 9px,
+                #766b6566 10px,
+                transparent 11px,
+                transparent 19px
+            ),
+            linear-gradient(
+                #f5f1ed,
+                #d8d1cc
+            );
 
         -webkit-background-clip: text;
         background-clip: text;
@@ -225,13 +240,19 @@ footer {
     }
 
     .brand b {
-        background-image: repeating-linear-gradient(
-            115deg,
-            #ed2020 0px,
-            #ed2020 5px,
-            #901515 6px,
-            #ed2020 8px
-        );
+        background-image:
+            repeating-linear-gradient(
+                125deg,
+                transparent 0px,
+                transparent 8px,
+                #790d0d88 9px,
+                transparent 10px,
+                transparent 17px
+            ),
+            linear-gradient(
+                #ff4545,
+                #c92020
+            );
 
         -webkit-background-clip: text;
         background-clip: text;
@@ -242,16 +263,17 @@ footer {
     .intro p,
     article p,
     footer span,
-    .meta span em,
+    .meta em,
     .download span {
-        background-image: repeating-linear-gradient(
-            117deg,
-            #eee 0px,
-            #eee 8px,
-            #c4b9b4 9px,
-            #eee 10px,
-            #eee 16px
-        );
+        background-image:
+            repeating-linear-gradient(
+                120deg,
+                #eee 0px,
+                #eee 12px,
+                #c1b7b2 13px,
+                #eee 14px,
+                #eee 23px
+            );
 
         -webkit-background-clip: text;
         background-clip: text;
@@ -259,22 +281,20 @@ footer {
     }
 
     small {
-        background-image: repeating-linear-gradient(
-            115deg,
-            #ff7777 0px,
-            #ff7777 7px,
-            #cb5555 8px,
-            #ff7777 9px
-        );
+        background-image:
+            repeating-linear-gradient(
+                120deg,
+                #ff7777 0px,
+                #ff7777 10px,
+                #c95b5b 11px,
+                #ff7777 12px,
+                #ff7777 20px
+            );
 
         -webkit-background-clip: text;
         background-clip: text;
         color: transparent;
     }
-}
-
-.meta em {
-    font-style: normal;
 }
 
 a:focus-visible {
@@ -292,12 +312,13 @@ a:focus-visible {
     }
 
     .brand {
-        font-size: 16px;
+        font-size: 17px;
         letter-spacing: 1px;
     }
 
     .brand b {
         font-size: 20px;
+        margin-right: 5px;
     }
 
     .download {
@@ -328,6 +349,7 @@ a:focus-visible {
         grid-template-columns: 1fr;
     }
 }
+
 </style>
 </head>
 
@@ -397,10 +419,10 @@ a:focus-visible {
 
             <article>
                 <small>ОБНОВЛЕНИЕ САЙТА</small>
-                <h3>Версия сайта 1.0.4</h3>
+                <h3>Версия сайта 1.0.5</h3>
                 <p>
-                    Обновлённое оформление сайта,
-                    потёртые надписи и полноэкранный фон.
+                    Обновлённые шрифты, улучшенная
+                    читаемость и атмосферные потёртости.
                 </p>
             </article>
 
@@ -429,7 +451,7 @@ a:focus-visible {
 
 <footer>
     <span>© 2026 Dead Horizon</span>
-    <span>Версия сайта: 1.0.4</span>
+    <span>Версия сайта: 1.0.5</span>
 </footer>
 
 </body>

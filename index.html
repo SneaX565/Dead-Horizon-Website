@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Dead Horizon — официальный сайт</title>
+    <title>Dead Horizon</title>
 
     <style>
         * {
@@ -13,7 +13,7 @@
 
         html {
             scroll-behavior: smooth;
-            scroll-padding-top: 100px;
+            scroll-padding-top: 90px;
         }
 
         body {
@@ -32,24 +32,23 @@
             position: sticky;
             top: 0;
             z-index: 5;
-            background: #100909f5;
-            border-bottom: 1px solid #612020;
+            min-height: 74px;
+            background: #100909ed;
+            border-bottom: 1px solid #712020;
             display: flex;
             align-items: center;
-            gap: 28px;
-            padding: 16px 5%;
-            flex-wrap: wrap;
+            gap: 24px;
+            padding: 12px 5%;
         }
 
         .brand {
             font-weight: 900;
-            letter-spacing: 4px;
+            letter-spacing: 3px;
         }
 
         .brand b {
             color: #ff3434;
-            font-size: 25px;
-            margin-right: 12px;
+            margin-right: 10px;
         }
 
         nav {
@@ -58,34 +57,24 @@
             margin-left: auto;
         }
 
-        nav a:hover {
-            color: #ff4444;
-        }
-
         .download {
             background: linear-gradient(120deg, #8b0808, #d41010);
             border: 1px solid #ff5151;
             border-radius: 8px;
-            padding: 12px 22px;
+            padding: 12px 20px;
             font-weight: bold;
-            box-shadow: 0 0 20px #e0000055;
-        }
-
-        .download:hover {
-            background: #e22222;
         }
 
         .hero {
-            min-height: 540px;
+            min-height: calc(100svh - 74px);
             display: flex;
             align-items: center;
-            padding: 65px 6%;
-            position: relative;
+            padding: 55px 6%;
             background:
-                linear-gradient(90deg, #100909 0%, #100909ee 28%, #10090988 48%, transparent 75%),
+                linear-gradient(90deg, #100909ed 0%, #100909a0 35%, transparent 80%),
                 linear-gradient(0deg, #100909, transparent 25%),
-                url('./dh-site-background.webp') right center / auto 100% no-repeat;
-            border-bottom: 2px solid #8e1717;
+                url('dh-site-background.webp') center/cover no-repeat;
+            border-bottom: 1px solid #8e1717;
         }
 
         .intro {
@@ -93,18 +82,13 @@
         }
 
         h1 {
-            font-family: Impact, 'Arial Black', sans-serif;
-            font-style: italic;
-            font-size: clamp(58px, 9vw, 125px);
-            line-height: .9;
-            letter-spacing: 1px;
-            margin: 0 0 30px;
-            text-shadow: 3px 5px #000;
+            margin: 0 0 25px;
         }
 
-        h1 span {
+        h1 img {
             display: block;
-            color: #ed2020;
+            width: min(100%, 600px);
+            height: auto;
         }
 
         .tagline {
@@ -115,7 +99,7 @@
         }
 
         .intro p {
-            color: #ccc;
+            color: #ddd;
             max-width: 560px;
             font-size: 18px;
         }
@@ -124,7 +108,6 @@
             display: flex;
             gap: 10px;
             flex-wrap: wrap;
-            margin-top: 25px;
         }
 
         .meta span {
@@ -136,13 +119,10 @@
 
         .news {
             padding: 38px 5% 55px;
-            background: radial-gradient(ellipse at bottom right, #380b0b, transparent 65%);
         }
 
         h2 {
             font-size: 30px;
-            line-height: 1.2;
-            text-transform: uppercase;
             border-left: 4px solid #e22;
             padding-left: 14px;
         }
@@ -158,12 +138,10 @@
             border-radius: 12px;
             padding: 24px;
             background: linear-gradient(135deg, #291010, #140b0b);
-            min-width: 0;
         }
 
         article h3 {
             margin: 12px 0 8px;
-            font-size: 21px;
         }
 
         article p {
@@ -182,7 +160,6 @@
             color: #aaa;
             display: flex;
             justify-content: space-between;
-            gap: 15px;
             flex-wrap: wrap;
         }
 
@@ -193,50 +170,36 @@
 
         @media (max-width: 800px) {
             header {
+                flex-wrap: wrap;
                 gap: 12px;
-                padding: 12px 4%;
             }
 
             .brand {
+                font-size: 13px;
                 letter-spacing: 1px;
-                font-size: 14px;
             }
 
             .download {
                 margin-left: auto;
-                padding: 10px;
                 font-size: 13px;
+                padding: 9px;
             }
 
             nav {
                 order: 3;
                 width: 100%;
                 margin: 0;
-                gap: 20px;
                 font-size: 14px;
             }
 
             .hero {
-                min-height: 500px;
-                padding: 45px 5%;
+                min-height: calc(100svh - 110px);
                 background-position: 65% center;
-                background-size: auto, auto, auto 100%;
-                background-image:
-                    linear-gradient(90deg, #100909ed, #10090977),
-                    linear-gradient(0deg, #100909, transparent 35%),
-                    url('./dh-site-background.webp');
+                padding: 40px 5%;
             }
 
             .cards {
                 grid-template-columns: 1fr;
-            }
-
-            .news {
-                padding: 25px 5%;
-            }
-
-            h2 {
-                font-size: 25px;
             }
         }
     </style>
@@ -262,10 +225,13 @@
     </header>
 
     <main>
+
         <section class="hero" id="about">
             <div class="intro">
 
-                <h1>DEAD<span>HORIZON</span></h1>
+                <h1>
+                    <img src="dh-logo.webp" alt="Dead Horizon">
+                </h1>
 
                 <div class="tagline">
                     Мир рухнул. Выживание только начинается.
@@ -283,24 +249,25 @@
                     <span>EXE</span>
                 </div>
 
-                <p style="font-size: 14px">
+                <p style="font-size:14px">
                     Скачайте и запустите DeadHorizon.exe.
                     Распаковка не требуется.
                 </p>
+
             </div>
         </section>
 
         <section class="news" id="news">
+
             <h2>Новости проекта</h2>
 
             <div class="cards">
 
                 <article>
                     <small>ОБНОВЛЕНИЕ САЙТА</small>
-                    <h3>Версия сайта 1.0.2</h3>
+                    <h3>Версия сайта 1.0.3</h3>
                     <p>
-                        Новый дизайн, удобная навигация
-                        и раздел новостей проекта.
+                        Полноэкранный фон и обновлённый логотип.
                     </p>
                 </article>
 
@@ -309,7 +276,6 @@
                     <h3>Версия 1.0.1</h3>
                     <p>
                         Лаунчер доступен в виде одного EXE-файла.
-                        Распаковывать архив больше не нужно.
                     </p>
                 </article>
 
@@ -324,11 +290,12 @@
 
             </div>
         </section>
+
     </main>
 
     <footer>
         <span>© 2026 Dead Horizon</span>
-        <span>Версия сайта: 1.0.2</span>
+        <span>Версия сайта: 1.0.3</span>
     </footer>
 
 </body>
